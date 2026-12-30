@@ -38,7 +38,7 @@ export default function App() {
       <h1>{'Happiest New Year Meghna!'.split(' ').map((word, i) =>
         <span key={i} style={{animationDelay: `${.2 + i * .18}s`}}>{word}{' '}</span>)}</h1>
       <p>Ek baat bolun ? sorry bolun nhi likhun ? </p>
-      <button className="open" onClick={open}>Open My Letter</button>
+      <button className="open" onClick={open}>Aaho😋</button>
     </main>}
     {stage === 'opening' && <div className="opening" role="status" aria-label="Opening your letter">
       <div className="env"><b className="paper"/><b className="front"/><b className="flap"/><b className="seal">M</b>
