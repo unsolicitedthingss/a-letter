@@ -382,7 +382,7 @@ export default function App() {
               onClick={closeNopePopup}
               type="button"
             >
-              Achha baba 🤭
+              ok 😅
             </button>
           </section>
         </div>
